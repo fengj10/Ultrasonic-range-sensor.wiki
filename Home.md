@@ -12,7 +12,7 @@ The HC-SR04 is widely used in robotics, automation, and other distance sensing a
 While the HC-SR04 is a widely used and reliable ultrasonic sensor module, it does have some disadvantages and limitations.
 One limitation is that it cannot detect objects that are very small or thin, such as a wire or a sheet of paper, since the ultrasonic waves may pass through them without reflecting back. Another limitation is that the sensor can be affected by temperature and humidity, which can affect the speed of sound and cause measurement errors. 
 Also, the HC-SR04 has a limited range of detection, with a maximum range of 400cm. This means that it may not be suitable for applications that require longer range sensing, such as in outdoor environments.
-## Components Required:
+## Components Required for the project:
 * Arudino Uno board
 * HC-SR04 ultrasonic sensor
 * Buzzer
