@@ -28,7 +28,9 @@ The circuit diagram for this project is shown below:
 ![image](https://user-images.githubusercontent.com/120220095/230822559-e3dc7131-3293-4f36-aec9-f8a4278b6f7e.png)
 ## Demo video:
 A demo video of the ultrasonic distance alarm project can be viewed here: 
-
 https://youtube.com/shorts/b24nU7i1W6c
+
+## Conclusion
+In conclusion, the HC-SR04 ultrasonic sensor is a reliable and cost-effective method for measuring distances and detecting the presence of objects. The ultrasonic distance alarm project demonstrates the practical applications of this technology in real-world scenarios. Despite its limitations, the HC-SR04 remains a popular and valuable component for many distance sensing applications.
 
 
