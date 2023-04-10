@@ -1,11 +1,13 @@
 # Project Report
-## HC-SR04 ultrasonic sensor
-In this project, I simulate an ultrasonic distence alarm. Ultrasonic distance alarm is a device that uses ultrasonic waves to detect the distance between an object and a sensor. The sensor emits high frequency sound waves that bounce off of nearby objects and return to the sensor. By measuring the time it takes for the sound waves to return, the distance between the object and the sensor can be calculated.  
-
-This technology has many practical applications, such as parking sensors in cars, obstacle detection in robotics, and even in home security systems. In this context, an ultrasonic distance alarm can be used to alert users when an object is too close to a designated area. For example, the alarm can be placed near a wall or a fence, and will sound when an object comes within a certain distance of the sensor. This can be useful for preventing accidents or intrusions.  
-
-Overall, the ultrasonic distance alarm is a versatile and reliable technology that can be used in a variety of contexts to detect and measure distances. Its ability to quickly and accurately sense the proximity of objects makes it a valuable tool in a range of fields.
-
+In this project, I simulate an ultrasonic distence alarm. Ultrasonic distance alarm is a device that uses ultrasonic waves to detect the distance between an object and a sensor, and using buzzer to worn your that the distence is too close.
+## Introduction to the HC-SR04 Ultrasonic Sensor and its Working Principle
+The HC-SR04 is the key componenet of this project and it is also the main target of this report. It is a popular ultrasonic sensor module that is commonly used for distance sensing applications. It is an inexpensive and easy-to-use module that measures distance by emitting ultrasonic waves and then detecting the echo reflected from nearby objects. The module includes a transmitter and a receiver, which work together to generate and detect the ultrasonic waves.
+### Overview of the HC-SR04 Ultrasonic Sensor Module
+The HC-SR04 operates at a frequency of 40 kHz and has a range of approximately 2cm to 400cm, with an accuracy of up to 3mm. It can be easily interfaced with a microcontroller such as an Arduino, Raspberry Pi, or other similar platforms. The module requires only four pins: VCC, GND, Trigger, and Echo. 
+The Trigger pin is used to send the ultrasonic signal, and the Echo pin is used to receive the reflected signal. By measuring the time between the sending of the signal and the receipt of the echo, the distance to the object can be calculated using the speed of sound.
+### Applications and Advantages of the HC-SR04 Ultrasonic Sensor
+The HC-SR04 is widely used in robotics, automation, and other distance sensing applications. It is a popular choice due to its low cost, ease of use, and accuracy. It is also available in various sizes and shapes, making it suitable for a variety of applications.
+### The Disadvantages and Limitations of it
 ## Components Required:
 * Arudino Uno board
 * HC-SR04 ultrasonic sensor
