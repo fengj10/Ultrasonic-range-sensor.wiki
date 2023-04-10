@@ -7,14 +7,12 @@ The HC-SR04 is the core component of this project, and understanding its working
 
 The HC-SR04 operates at a frequency of 40 kHz and has a range of approximately 2cm to 400cm, with an accuracy of up to 3mm. It can be easily interfaced with a microcontroller such as an Arduino, Raspberry Pi, or other similar platforms. The module requires only four pins: VCC, GND, Trigger, and Echo. The Trigger pin is used to send the ultrasonic signal, and the Echo pin is used to receive the reflected signal. By measuring the time between the sending of the signal and the receipt of the echo, the distance to the object can be calculated using the speed of sound.
 
-
 ### Applications and Advantages of the HC-SR04 Ultrasonic Sensor
-The HC-SR04 is widely used in robotics, automation, and other distance sensing applications. It is a popular choice due to its low cost, ease of use, and accuracy. It is also available in various sizes and shapes, making it suitable for a variety of applications.
-### The Disadvantages and Limitations of it
-While the HC-SR04 is a widely used and reliable ultrasonic sensor module, it does have some disadvantages and limitations.
-One limitation is that it cannot detect objects that are very small or thin, such as a wire or a sheet of paper, since the ultrasonic waves may pass through them without reflecting back. Another limitation is that the sensor can be affected by temperature and humidity, which can affect the speed of sound and cause measurement errors. 
-Also, the HC-SR04 has a limited range of detection, with a maximum range of 400cm. This means that it may not be suitable for applications that require longer range sensing, such as in outdoor environments.
-## Components Required for the project:
+The HC-SR04 is widely used in robotics, automation, and other distance sensing applications due to its low cost, ease of use, and accuracy. It is also available in various sizes and shapes, making it suitable for a variety of applications.
+### The Disadvantages and Limitations
+While the HC-SR04 is a widely used and reliable ultrasonic sensor module, it does have some limitations. It cannot detect objects that are very small or thin, and the sensor can be affected by temperature and humidity, which can cause measurement errors. Additionally, the HC-SR04 has a limited range of detection, with a maximum range of 400cm, making it unsuitable for some long-range sensing applications.
+
+## Components Required:
 * Arudino Uno board
 * HC-SR04 ultrasonic sensor
 * Buzzer
@@ -23,9 +21,14 @@ Also, the HC-SR04 has a limited range of detection, with a maximum range of 400c
 * Resistor
 * LCD screen
 * Potentiometer	
+
 ## Circuit
+The circuit diagram for this project is shown below:
+
 ![image](https://user-images.githubusercontent.com/120220095/230822559-e3dc7131-3293-4f36-aec9-f8a4278b6f7e.png)
 ## Demo video:
+A demo video of the ultrasonic distance alarm project can be viewed here: 
+
 https://youtube.com/shorts/b24nU7i1W6c
 
 
