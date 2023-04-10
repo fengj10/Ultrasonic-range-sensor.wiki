@@ -16,4 +16,6 @@ Overall, the ultrasonic distance alarm is a versatile and reliable technology th
 * LCD screen
 * Potentiometer	
 ## Circuit
+![image](https://user-images.githubusercontent.com/120220095/230822559-e3dc7131-3293-4f36-aec9-f8a4278b6f7e.png)
+## Demo video:
 
