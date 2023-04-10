@@ -26,6 +26,10 @@ While the HC-SR04 is a widely used and reliable ultrasonic sensor module, it doe
 The circuit diagram for this project is shown below:
 
 ![image](https://user-images.githubusercontent.com/120220095/230822559-e3dc7131-3293-4f36-aec9-f8a4278b6f7e.png)
+
+##Picture of the prototype
+![IMG_0646](https://user-images.githubusercontent.com/120220095/230826365-5682e26f-e711-4c4f-a2ec-dcfdcd135c9b.JPG)
+
 ## Demo video:
 A demo video of the ultrasonic distance alarm project can be viewed here: 
 https://youtube.com/shorts/b24nU7i1W6c
