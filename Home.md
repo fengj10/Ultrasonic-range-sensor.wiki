@@ -8,6 +8,9 @@ The Trigger pin is used to send the ultrasonic signal, and the Echo pin is used 
 ### Applications and Advantages of the HC-SR04 Ultrasonic Sensor
 The HC-SR04 is widely used in robotics, automation, and other distance sensing applications. It is a popular choice due to its low cost, ease of use, and accuracy. It is also available in various sizes and shapes, making it suitable for a variety of applications.
 ### The Disadvantages and Limitations of it
+While the HC-SR04 is a widely used and reliable ultrasonic sensor module, it does have some disadvantages and limitations.
+One limitation is that it cannot detect objects that are very small or thin, such as a wire or a sheet of paper, since the ultrasonic waves may pass through them without reflecting back. Another limitation is that the sensor can be affected by temperature and humidity, which can affect the speed of sound and cause measurement errors. 
+The HC-SR04 has a limited range of detection, with a maximum range of 400cm. This means that it may not be suitable for applications that require longer range sensing, such as in outdoor environments.
 ## Components Required:
 * Arudino Uno board
 * HC-SR04 ultrasonic sensor
