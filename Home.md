@@ -1,6 +1,7 @@
 # Project Report
 In this project, I simulate an ultrasonic distence alarm. Ultrasonic distance alarm is a device that uses ultrasonic waves to detect the distance between an object and a sensor, and using buzzer to worn your that the distence is too close.
-## Introduction to the HC-SR04 Ultrasonic Sensor and its Working Principle
+## HC-SR04 Ultrasonic Sensor
+### Introduction to the HC-SR04 Ultrasonic Sensor and its Working Principle
 The HC-SR04 is the key componenet of this project and it is also the main target of this report. It is a popular ultrasonic sensor module that is commonly used for distance sensing applications. It is an inexpensive and easy-to-use module that measures distance by emitting ultrasonic waves and then detecting the echo reflected from nearby objects. The module includes a transmitter and a receiver, which work together to generate and detect the ultrasonic waves.
 ### Overview of the HC-SR04 Ultrasonic Sensor Module
 The HC-SR04 operates at a frequency of 40 kHz and has a range of approximately 2cm to 400cm, with an accuracy of up to 3mm. It can be easily interfaced with a microcontroller such as an Arduino, Raspberry Pi, or other similar platforms. The module requires only four pins: VCC, GND, Trigger, and Echo. 
